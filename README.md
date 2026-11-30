@@ -14,7 +14,7 @@ El [seguimiento de mapa, rutas y permisos](docs/03%20Implementaci%C3%B3n/Sprint%
 
 ## Cierre académico del Sprint 4 — Inspección 5 (2026-11-16)
 
-La entrega final del **Sprint 4** se consolida en la carpeta [docs/03 Implementación/Sprint 4/](docs/03%20Implementaci%C3%B3n/Sprint%204/) (accesible también como [docs/03 Inplementación/Sprint 4/](docs/03%20Inplementaci%C3%B3n/Sprint%204/) vía enlace simbólico institucional). Comprende el 100 % del alcance del backlog (**89/89 Story Points**), suite E2E automatizada con Playwright en Chromium, Firefox y WebKit, evaluación cuantitativa de usabilidad SUS ($n=6$, score 81.67 "Excelente"), tres flujos de CI/CD operativos y despliegue en producción Dokploy.
+La entrega final del **Sprint 4** se consolida en la carpeta [docs/03 Implementación/Sprint 4/](docs/03%20Implementaci%C3%B3n/Sprint%204/). Comprende el 100 % del alcance del backlog (**89/89 Story Points**), suite E2E automatizada con Playwright en Chromium, Firefox y WebKit, evaluación cuantitativa de usabilidad SUS ($n=6$, score 81.67 "Excelente"), tres flujos de CI/CD operativos y despliegue en producción Dokploy.
 
 | Informe Obligatorio (Sprint 4) | Archivo Entregable | Alcance Técnico Verificable |
 | :--- | :--- | :--- |
@@ -69,7 +69,7 @@ abajo no constituyen una nueva aceptación: EN-007/008 y su posible doble conteo
 | **Duración**               | 14 semanas (4 iteraciones)                          |
 | **Enfoque**                | Híbrido con dominancia ágil (iterativo-incremental) |
 | **Presupuesto**            | S/ 500,000 (MVP) + S/ 120,000 anual operativo       |
-| **Versión documento**      | V_1_5_0 (corte documental QA 2026-10-27)              |
+| **Versión documento**      | V_1_6_0 (cierre Sprint 4 — 2026-11-16)              |
 
 ## Índice de documentación
 
@@ -155,6 +155,20 @@ La documentación de la Fase 03 se organiza en `docs/03 Implementación/Sprint 1
 | 45  | [02 Retrospectiva del Sprint V_1_0_0.md](docs/03%20Implementaci%C3%B3n/Sprint%204/02%20Retrospectiva%20del%20Sprint%20V_1_0_0.md) | Retrospectiva metodológica, lecciones aprendidas en 4 ejes y plan de acción SMART A-17 a A-20 |
 | 46  | [03 Analisis PlayWrigth V_1_0_0.md](docs/03%20Implementaci%C3%B3n/Sprint%204/03%20Analisis%20PlayWrigth%20V_1_0_0.md) | Suite E2E multi-navegador con Playwright (Chromium/Firefox/WebKit), métricas Core Web Vitals, latencia API y reportes HTML |
 | 47  | [04 Usabilidad V_1_0_0.md](docs/03%20Implementaci%C3%B3n/Sprint%204/04%20Usabilidad%20V_1_0_0.md) | Evaluación psicométrica cuantitativa SUS ($n=6$ evaluadores), cálculo aritmético, puntaje global 81.67 (Grado A) y optimizaciones UI/UX |
+
+## Fase 04: Cierre del Proyecto
+
+La documentación de la Fase 04 reside en `docs/04 Cierre/`. Cada documento es accesible desde su vínculo relativo y contiene un enlace de retorno a este README.
+
+| Doc | Archivo | Descripción |
+| --- | --- | --- |
+| 48  | [01 Reporte de Estado V_1_0_0.md](docs/04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md) | Estado al corte del cierre: alcance (89/89 SP), cronograma, costos y proyección post-MVP |
+| 49  | [02 Reporte de Variación V_1_0_0.md](docs/04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md) | Desviaciones de cronograma, costo y calidad con causa raíz y respuesta |
+| 50  | [03 Reporte de Análisis de Valor Ganado - EVM V_1_0_0.md](docs/04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md) | EVM con PV/EV/AC, SV/CV, SPI/CPI y las tres fórmulas EAC |
+| 51  | [04 Tableros de Control - Híbridos V_1_0_0.md](docs/04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md) | Semáforo RAG por componente y gráficos de desempeño predictivo/ágil |
+| 52  | [05 Radiadores de Información V_1_0_0.md](docs/04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md) | Burndown, burnup, tablero Scrum, mood chart y retrospectivas |
+| 53  | [06 Reporte Final del Proyecto V_1_0_0.md](docs/04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md) | Desempeño global por hitos, riesgos y evaluación del éxito |
+| 54  | [07 Reporte Final de Lecciones Aprendidas V_1_0_0.md](docs/04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md) | Matriz de aprendizajes por categoría de gestión y recomendaciones |
 
 ## Resumen de objetivos y KPIs
 
@@ -309,8 +323,9 @@ La documentación se genera a partir de la consigna del proyecto "PathSeek" – 
 ## Cómo leer
 
 1. Revisa `docs/01 Inicio/` en orden numérico (01 → 13) para una lectura secuencial.
-2. Continúa con `docs/02 Planificación/` (01 → 04) y con la Fase 03 en `docs/03 Implementación/Sprint 1/`, `docs/03 Implementación/Sprint 2/` y `docs/03 Implementación/Sprint 3/`.
-3. Cada documento incluye su propio "Control de versiones" y "Referencia" al final.
+2. Continúa con `docs/02 Planificación/` (01 → 04) y con la Fase 03 en `docs/03 Implementación/Sprint 1/`, `docs/03 Implementación/Sprint 2/`, `docs/03 Implementación/Sprint 3/` y `docs/03 Implementación/Sprint 4/`.
+3. Cierra con la Fase 04 en `docs/04 Cierre/` (01 → 07): reportes de estado, variación, EVM, tableros, radiadores, reporte final y lecciones aprendidas.
+4. Cada documento incluye su propio "Control de versiones" y "Referencia" al final.
 
 ## Control de versiones
 
@@ -321,4 +336,6 @@ La documentación se genera a partir de la consigna del proyecto "PathSeek" – 
 | V_1_2_0 | 2026-10-06 | Sincronización con los entregables del Sprint 2: actualización de la Fase 03 (Implementación), enlaces relativos de ida y vuelta y despliegue en producción. | Equipo PIPRE |
 | V_1_3_0 | 2026-10-25 | Cierre del Sprint 3: Fase 03 reorganizada por carpetas `docs/03 Implementación/Sprint 1/`, `docs/03 Implementación/Sprint 2/` y `docs/03 Implementación/Sprint 3/` (recuperación del Sprint 1, reubicación del Sprint 2 y entregables completos del Sprint 3). | Equipo PIPRE |
 | V_1_4_0 | 2026-10-25 | Cierre del Sprint 3 corregido a 31/31 SP (75/89, 84.3 %) y 124 pruebas backend; Fase 03 consolidada dentro de `docs/03 Implementación/`. | Equipo PIPRE |
+| V_1_5_0 | 2026-10-27 | Corte documental QA: se registran los informes obligatorios del Sprint 3 (revisión, retrospectiva, calidad, OWASP y WCAG) y las cifras del corte QA. | Equipo PIPRE |
+| V_1_6_0 | 2026-11-16 | Cierre del Sprint 4 (89/89 SP): se incorpora la Fase 04 (`docs/04 Cierre/`) con los 7 documentos de gestión y cierre exigidos por la consigna de evaluación final. | Equipo PIPRE |
 
