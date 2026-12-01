@@ -369,4 +369,53 @@ Suite de pruebas automatizadas E2E multi-navegador en Chromium, Firefox y WebKit
 
 Ficha técnica del cuestionario psicométrico System Usability Scale (SUS), muestra representativa $n=6$ usuarios de UGEL Huancayo, cálculo matemático individual y promedio global de 81.67 puntos (Calificación "Excelente", Grado A), superando el benchmark estándar de 68 puntos, junto con matriz de cuellos de botella detectados y resueltos.
 
+## Fase 04 — Cierre del Proyecto
+
+### [Cierre · Reporte de Estado V_1_0_0](04%20Cierre/01%20Reporte%20de%20Estado%20V_1_0_0.md)
+
+## 1. Información de Alcance
+## 2. Información de Cronograma
+## 3. Información de Costos
+## 4. Proyección (Look Ahead)
+## 5. Riesgos, Incidentes y Comentarios
+
+### [Cierre · Reporte de Variación V_1_0_0](04%20Cierre/02%20Reporte%20de%20Variaci%C3%B3n%20V_1_0_0.md)
+
+## 1. Variación de Cronograma
+## 2. Variación de Costo
+## 3. Variación de Calidad
+
+### [Cierre · Análisis de Valor Ganado - EVM V_1_0_0](04%20Cierre/03%20Reporte%20de%20An%C3%A1lisis%20de%20Valor%20Ganado%20-%20EVM%20V_1_0_0.md)
+
+## 1. Métricas de Desempeño EVM (PV, EV, AC, SV, CV, SPI, CPI)
+## 2. Porcentajes de Avance Acumulado
+## 3. Análisis de Desviaciones
+## 4. Estimaciones a la Conclusión (EAC ×3)
+
+### [Cierre · Tableros de Control - Híbridos V_1_0_0](04%20Cierre/04%20Tableros%20de%20Control%20-%20H%C3%ADbridos%20V_1_0_0.md)
+
+## 1. Justificación de Métricas (Less is More)
+## 2. Tabla Semáforo (RAG) por Componente
+## 3. Gráficos de Desempeño Predictivo y Ágil
+
+### [Cierre · Radiadores de Información V_1_0_0](04%20Cierre/05%20Radiadores%20de%20Informaci%C3%B3n%20V_1_0_0.md)
+
+## 1. Burndown Chart
+## 2. Burnup Chart
+## 3. Task Board / Tablero Kanban
+## 4. Mood Chart
+## 5. Tableros de Retrospectiva
+
+### [Cierre · Reporte Final del Proyecto V_1_0_0](04%20Cierre/06%20Reporte%20Final%20del%20Proyecto%20V_1_0_0.md)
+
+## 1. Descripción General del Proyecto
+## 2. Resumen de Desempeño (Alcance, Calidad, Cronograma, Costo)
+## 3. Resumen de Riesgos, Incidentes e Impedimentos
+## 4. Evaluación del Éxito y Cierre
+
+### [Cierre · Lecciones Aprendidas V_1_0_0](04%20Cierre/07%20Reporte%20Final%20de%20Lecciones%20Aprendidas%20V_1_0_0.md)
+
+## 1. Matriz Consolidada de Aprendizajes
+## 2. Conclusiones de la Retrospectiva de Cierre
+
 
